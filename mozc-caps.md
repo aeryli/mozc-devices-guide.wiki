@@ -2,17 +2,17 @@
 
 <table><tr><td>
 
-![caps](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/images/caps.webp)
+![caps](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/images/caps.webp)
 </td><td>
 
-![Gboard CAPS version](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/header.jpg)
+![Gboard CAPS version](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/header.jpg)
 </td></tr>
 <tr><td colspan="2">
 
 - [Blog](https://g.co/CAPS)
 - [Promotional video](https://www.youtube.com/watch?v=6vib77CUxNM)
 - [Announce](https://japan.googleblog.com/2023/10/caps.html)
-- Source: [/mozc-caps](https://github.com/aeryli/mozc-devices-guide/tree/main/mozc-caps)
+- Source: [/mozc-caps](https://github.com/aeryli/mozc-google-caps/tree/main/mozc-caps)
 - Release date: Oct 1st, 2023
 - Date  Edited: July 1st, 2026
 </td></tr>
@@ -47,35 +47,35 @@ This is not an officially supported Google product.
 ### Step 1: Prepare required parts
 <table><tr> 3D printed parts: <td>
 
-- [bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/bump_cap_insert_mount.stl) x 2
+- [bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/hardware/bump_cap_insert_mount.stl) x 2
   \
-  ![bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/bump_cap_insert_mount.png)
+  ![bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/bump_cap_insert_mount.png)
 </td><td>
 
-- [sliding plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/sliding_plate.stl) x 2
+- [sliding plate](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/hardware/sliding_plate.stl) x 2
   \
-  ![sliding plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/sliding_plate.png)
+  ![sliding plate](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/sliding_plate.png)
 </td><td>
 
-- [top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate_angle_bracket_mount.stl) x 2
+- [top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/hardware/top_plate_angle_bracket_mount.stl) x 2
   \
-  ![top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/top_plate_angle_bracket_mount.png)
+  ![top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/top_plate_angle_bracket_mount.png)
 </td><td>
 
-- [switch mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/switch_mount.stl) x 1
+- [switch mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/hardware/switch_mount.stl) x 1
   \
-  ![switch mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_mount.png)
+  ![switch mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/switch_mount.png)
 </td><td>
 
-- [top plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate.stl) x 1
+- [top plate](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/hardware/top_plate.stl) x 1
   \
-  ![top plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/top_board.png)
+  ![top plate](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/top_board.png)
 </td></tr></table>
 
 ### Step 2: Wiring
 <table><tr><td colspan="4">
 
-![switch with wire harness](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_harness.jpg)
+![switch with wire harness](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/switch_harness.jpg)
 </td><td>
 
 Connect the NO and the C terminals of the micro switch to the black and yellow
@@ -88,36 +88,36 @@ GND of M5StickC Plus.)
 
 1. Put 2 rubber bands across the two latches on the sliding plates.
    \
-   ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/attach_rubber_band.jpg)
+   ![a](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/attach_rubber_band.jpg)
 </td><td>
 
 2. Attach one of the top plate angle bracket mounts to one of the sliding plates
    and fasten using M3 screws. Repeat for the other set.
    \
-   ![outer_rail to top_plate_holder](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_1.png)
+   ![outer_rail to top_plate_holder](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/assembly_1.png)
 </td><td>
 
 3. Fasten the angle bracket mount and sliding plate assemblies to the top plate
    using M3 screws \
-   ![top_plate_holder to top_plate 1](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_2.png)
+   ![top_plate_holder to top_plate 1](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/assembly_2.png)
    \
-   ![top_plate_holder to top_plate 2](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_3.png)
+   ![top_plate_holder to top_plate 2](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/assembly_3.png)
 </td><td>
 
 4. Screw the micro switch to the switch mount.
    \
-   ![micro switch screwed on to a mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_with_mount.jpg)
+   ![micro switch screwed on to a mount](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/switch_with_mount.jpg)
 </td></tr><tr><td>
 
 5. Glue the switch mount to one of the sliding plates. Check that the switch can
    be pressed by testing using one of the bump cap insert mounts.
    \
-   ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_pressed.jpg)
+   ![a](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/switch_pressed.jpg)
 </td><td>
 
 6. Attach the mounts to the left and right side of the cap, and adhere using hot
    glue. \
-   ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/mount_inner_rail.jpg)
+   ![a](https://raw.githubusercontent.com/aeryli/mozc-google-caps/refs/heads/main/mozc-caps/images/mount_inner_rail.jpg)
 </td><td>
 
 7. Combine the two parts by attaching the sliding plates to the rails on the
