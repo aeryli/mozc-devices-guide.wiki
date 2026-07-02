@@ -1,4 +1,18 @@
-# Gboard CAPS version
+# Google Caps
+
+![caps](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/images/caps.webp)
+
+[Gboard 帽バージョン](https://g.co/CAPS)<br>
+[Gboard CAPS version](https://g.co/CAPS)
+
+入力は、帽険だ。
+
+- [Promotional video](https://www.youtube.com/watch?v=6vib77CUxNM)
+- [Announce](https://japan.googleblog.com/2023/10/caps.html)
+- Release date: Oct 1, 2023
+- Source: [/mozc-caps](./mozc-caps)
+
+
 
 This directory contains the firmware and hardware design for Gboard CAPS
 version, which was released on **Oct 1, 2023**.
