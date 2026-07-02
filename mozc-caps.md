@@ -23,10 +23,8 @@ This is not an officially supported Google product.
 
 # Contents
 
-The directory structure is as follows:
-
-- hardware:  STL files for mechanical parts.
-- firmware:  Arduino sketch.
+- hardware:  Building, parts
+- firmware:  Software.
 
 # Hardware
 
@@ -47,73 +45,88 @@ The directory structure is as follows:
 ## Building
 
 ### Step 1: Prepare required parts
-
-3D printed parts:
+<table><tr> 3D printed parts: <td>
 
 - [bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/bump_cap_insert_mount.stl) x 2
   \
   ![bump cap insert mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/bump_cap_insert_mount.png)
+</td><td>
+
 - [sliding plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/sliding_plate.stl) x 2
   \
-  ![sliding plate]https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/sliding_plate.png)
-- [top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate_angle_bracket_mount.stl)
-  x 2
+  ![sliding plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/sliding_plate.png)
+</td><td>
+
+- [top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate_angle_bracket_mount.stl) x 2
   \
   ![top plate angle bracket mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/top_plate_angle_bracket_mount.png)
+</td><td>
+
 - [switch mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/switch_mount.stl) x 1
   \
   ![switch mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_mount.png)
+</td><td>
 
-Other parts:
-
-- top plate: made of 160mm x 160mm x T2.5mm MDF board
-  ![top plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/top_board.png) \
-  Alternatively, you can 3D print this
-  part ([top_plate.stl](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate.stl))
+- [top plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate.stl) x 1
+  \
+  ![top plate](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/top_board.png)
+</td></tr></table>
 
 ### Step 2: Wiring
+<table><tr><td colspan="4">
+
+![switch with wire harness](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_harness.jpg)
+</td><td>
 
 Connect the NO and the C terminals of the micro switch to the black and yellow
 wires of the Grove cable, in any order. (These will be connected to port G33 and
 GND of M5StickC Plus.)
-\
-![switch with wire harness](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_harness.jpg)
+</td></tr></table>
 
 ### Step 3: Build
+<table><tr><td>
 
 1. Put 2 rubber bands across the two latches on the sliding plates.
    \
    ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/attach_rubber_band.jpg)
+</td><td>
 
-1. Attach one of the top plate angle bracket mounts to one of the sliding plates
+2. Attach one of the top plate angle bracket mounts to one of the sliding plates
    and fasten using M3 screws. Repeat for the other set.
    \
    ![outer_rail to top_plate_holder](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_1.png)
+</td><td>
 
-1. Fasten the angle bracket mount and sliding plate assemblies to the top plate
+3. Fasten the angle bracket mount and sliding plate assemblies to the top plate
    using M3 screws \
    ![top_plate_holder to top_plate 1](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_2.png)
    \
    ![top_plate_holder to top_plate 2](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/assembly_3.png)
+</td><td>
 
-1. Screw the micro switch to the switch mount.
+4. Screw the micro switch to the switch mount.
    \
    ![micro switch screwed on to a mount](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_with_mount.jpg)
+</td></tr><tr><td>
 
-1. Glue the switch mount to one of the sliding plates. Check that the switch can
+5. Glue the switch mount to one of the sliding plates. Check that the switch can
    be pressed by testing using one of the bump cap insert mounts.
    \
    ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_pressed.jpg)
+</td><td>
 
-1. Attach the mounts to the left and right side of the cap, and adhere using hot
+6. Attach the mounts to the left and right side of the cap, and adhere using hot
    glue. \
    ![a](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/mount_inner_rail.jpg)
+</td><td>
 
-1. Combine the two parts by attaching the sliding plates to the rails on the
+7. Combine the two parts by attaching the sliding plates to the rails on the
    bump cap insert mounts.
+</td><td>
 
-1. Attach M5StickC Plus and connect the other side of the Grove connector that
+8. Attach M5StickC Plus and connect the other side of the Grove connector that
    is attached to the micro switch.
+</td></tr></table>
 
 ## Firmware
 
@@ -157,19 +170,3 @@ Japanese Input/Gboard installed.
 Note: This keyboard keeps sending keycodes even before you press the key. It is
 for showing a preview of the selected character to be input on the connected
 device.
-
-## License
-
-```
-Licensed under the Apache License, Version 2.0 (the "License"); you may
-not use this file except in compliance with the License. You may obtain
-a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-```
