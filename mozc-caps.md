@@ -1,36 +1,36 @@
 # Google Caps
 
+<table><tr><td>
+
 ![caps](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/images/caps.webp)
-
-[Gboard 帽バージョン](https://g.co/CAPS)<br>
-[Gboard CAPS version](https://g.co/CAPS)
-
-入力は、帽険だ。
-
-- [Promotional video](https://www.youtube.com/watch?v=6vib77CUxNM)
-- [Announce](https://japan.googleblog.com/2023/10/caps.html)
-- Release date: Oct 1, 2023
-- Source: [/mozc-caps](./mozc-caps)
-
-
-
-This directory contains the firmware and hardware design for Gboard CAPS
-version, which was released on **Oct 1, 2023**.
-
-This is not an officially supported Google product.
+</td><td>
 
 ![Gboard CAPS version](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/header.jpg)
+</td></tr>
+<tr><td colspan="2">
 
-## Contents
+- [Blog](https://g.co/CAPS)
+- [Promotional video](https://www.youtube.com/watch?v=6vib77CUxNM)
+- [Announce](https://japan.googleblog.com/2023/10/caps.html)
+- Source: [/mozc-caps](https://github.com/aeryli/mozc-devices-guide/tree/main/mozc-caps)
+- Release date: Oct 1st, 2023
+- Date  Edited: July 1st, 2026
+</td></tr>
+</table>
+
+This directory contains the firmware and hardware design for Gboard CAPS, released on **Oct 1, 2023**.
+This is not an officially supported Google product.
+
+# Contents
 
 The directory structure is as follows:
 
-- hardware/ : STL files for mechanical parts.
-- firmware/ : Arduino sketch.
+- hardware:  STL files for mechanical parts.
+- firmware:  Arduino sketch.
 
-## Building Gboard CAPS Version
+# Hardware
 
-### Parts
+## Parts
 
 - M5StickC Plus
 - SS-10GL13 micro switch
@@ -44,9 +44,9 @@ The directory structure is as follows:
 - 160mm x 160mm x T2.5mm MDF board (or substitute a 3D printed part; see next
   section)
 
-### Hardware
+## Building
 
-#### Step 1: Prepare required parts
+### Step 1: Prepare required parts
 
 3D printed parts:
 
@@ -71,7 +71,7 @@ Other parts:
   Alternatively, you can 3D print this
   part ([top_plate.stl](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/hardware/top_plate.stl))
 
-#### Step 2: Wiring
+### Step 2: Wiring
 
 Connect the NO and the C terminals of the micro switch to the black and yellow
 wires of the Grove cable, in any order. (These will be connected to port G33 and
@@ -79,7 +79,7 @@ GND of M5StickC Plus.)
 \
 ![switch with wire harness](https://raw.githubusercontent.com/aeryli/mozc-devices-guide/refs/heads/main/mozc-caps/images/switch_harness.jpg)
 
-#### Step 3: Build
+### Step 3: Build
 
 1. Put 2 rubber bands across the two latches on the sliding plates.
    \
@@ -115,9 +115,9 @@ GND of M5StickC Plus.)
 1. Attach M5StickC Plus and connect the other side of the Grove connector that
    is attached to the micro switch.
 
-### Firmware
+## Firmware
 
-#### Step 1: Environment setup
+### Step 1: Environment setup
 
 - Arduino IDE
 - Libraries
@@ -133,12 +133,12 @@ GND of M5StickC Plus.)
       [imu.cpp](https://github.com/yamaguchi-am/m5stack-examples/blob/main/imu/imu.cpp)
       from this repository and put them into firmware/ directory.
 
-#### Step 2: Compile and upload
+### Step 2: Compile and upload
 
 - Compile and upload the mozc-caps.ino firmware to the M5StickC Plus using
   Arduino IDE.
 
-#### Step 3: Calibration
+### Step 3: Calibration
 
 - IMU (gyro sensor) calibration
   - After powering on the M5StickC Plus, the firmware will run calibration for
@@ -149,7 +149,7 @@ GND of M5StickC Plus.)
   - When Button A is pressed, the origin direction is set to the current
     orientation of the device.
 
-#### Step 4: Connect
+### Step 4: Connect
 
 Connect the keyboard via Bluetooth to a PC or other device that has Google
 Japanese Input/Gboard installed.
