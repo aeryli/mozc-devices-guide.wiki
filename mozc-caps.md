@@ -30,17 +30,16 @@ This is not an officially supported Google product.
 
 ## Parts
 
-- M5StickC Plus
-- SS-10GL13 micro switch
+- [M5StickC Plus](https://shop.m5stack.com/products/m5stickc-plus-esp32-pico-mini-iot-development-kit)
+- [SS-10GL13 micro switch](https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/SS-10GL13/369863)
 - [INC-100 bump cap insert](https://www.midori-helmet.jp/pickup/inc-100/)
 - [Grove connector cable](https://akizukidenshi.com/catalog/g/gC-16938/)
-- M3x10mm screw x 8
-- M2x8mm screw x 2
-- rubber band x 4
-- hot glue
+- [M3x10mm screw x 8](https://www.amazon.com/Phillips-Machine-Stainless-Hardware-Fastener/dp/B0FM8DHKKP/)
+- [M2x8mm screw x 2](https://www.amazon.com/uxcell-Notebook-Computer-Phillips-Fastener/dp/B082XXRTPK/)
+- [rubber band x 4](https://www.google.com/search?q=rubber%20bands)
+- [hot glue](https://www.acehardware.com/departments/tools/fastening-tools/glue-guns/2801595)
 - heat shrink tubing
-- 160mm x 160mm x T2.5mm MDF board (or substitute a 3D printed part; see next
-  section)
+- top plate (160mm x 160mm x T2.5mm MDF board or a 3D printed part)
 
 ## Building
 
